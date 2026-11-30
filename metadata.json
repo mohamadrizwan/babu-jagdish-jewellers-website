@@ -1,0 +1,6 @@
+{
+  "name": "Babu Jagdish Jewellers — Vivah Utsav",
+  "description": "Vivah Utsav Diamond Ring QR Campaign, One-Time Customer Registration with Google Sheets Auto-Sync, Lucky Draw Console, and Bridal Sales Growth Studio for Babu Jagdish Jewellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
